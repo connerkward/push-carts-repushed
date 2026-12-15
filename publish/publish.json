@@ -1,0 +1,55 @@
+{
+  "mod_id": "tradewind_push_carts",
+  "display_name": "Push Carts: Repushed",
+  "slug": "push-carts-repushed",
+  "summary": "A hand-pulled push cart: haul it by hand, carry 9 stacks, wear out its wheels and fit a spare. Standalone, needs only NeoForge.",
+  "license_id": "MIT",
+  "version_from": "gradle.properties",
+  "jar": "build/libs/pushcarts-neoforge-1.21.1-{version}.jar",
+  "client_side": "required",
+  "server_side": "required",
+  "modrinth_categories": [
+    "transportation",
+    "storage"
+  ],
+  "curseforge_categories": [
+    "Adventure and RPG"
+  ],
+  "dependencies": [],
+  "links": {
+    "source": "https://github.com/connerkward/push-carts-repushed",
+    "issues": "https://github.com/connerkward/push-carts-repushed/issues"
+  },
+  "listing": {
+    "modrinth": "publish/MODRINTH.md",
+    "curseforge": "publish/CURSEFORGE.md",
+    "changelog": "publish/CHANGELOG.md",
+    "icon": "publish/icon.png",
+    "banner": "publish/banner.png"
+  },
+  "gallery": [
+    {
+      "file": "pushcarts-repushed-01-push-cart.png",
+      "title": "Push cart",
+      "description": "A loaded push cart on the grass; another, worn out, smoking behind it."
+    },
+    {
+      "file": "pushcarts-repushed-02-broken-down.png",
+      "title": "Broken down",
+      "description": "A push cart whose wheels wore out: it stops and smokes until repaired with a Cart Wheel."
+    },
+    {
+      "file": "pushcarts-repushed-03-cart-yard.png",
+      "title": "Cart yard",
+      "description": "Push carts parked in a yard, one broken down."
+    }
+  ],
+  "export": {
+    "exclude": [
+      "build/**",
+      "run/**",
+      ".gradle/**"
+    ],
+    "jar_exclude": []
+  }
+}
