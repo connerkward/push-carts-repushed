@@ -25,7 +25,7 @@ public final class PushCartRegistry {
     public static final DeferredHolder<Item, Item> CART_WHEEL = ITEMS.register("cart_wheel", () -> new Item(new Item.Properties()));
 
     /** Namespaces this cart used before it became its own mod: wagonwear 0.x/1.0 ({@code tradewind_wagons}) and the working title. */
-    private static final String[] OLD_NAMESPACES = {"tradewind_wagons", "wagonwear"};
+    private static final String[] OLD_NAMESPACES = {"tradewind_wagons", "tradewind_wagons"};
 
     private PushCartRegistry() {}
 

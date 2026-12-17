@@ -11,7 +11,7 @@ First release as its own mod, for Minecraft 1.21.1 on NeoForge. Needs nothing bu
 - Wheels wear with distance (roads 0.5x, full cart up to +50%); at 100 wear the cart breaks down, is let go and held still, and is drawn crashed on clients.
 - Cart Wheel item (`tradewind_push_carts:cart_wheel`): four sticks around an iron nugget. Right-click the cart with a wheel (full repair) or iron ingots (35 wear each).
 - Vanilla-only recipe: a boat, two Cart Wheels and an iron ingot.
-- Registry aliases from `tradewind_wagons:push_cart` and `wagonwear:push_cart` (item and entity) so old worlds keep their carts.
+- Registry aliases from `tradewind_wagons:push_cart` and `tradewind_wagons:push_cart` (item and entity) so old worlds keep their carts.
 - Config `config/tradewind_push_carts-common.toml`.
 
 ### Changed from the push cart in wagonwear

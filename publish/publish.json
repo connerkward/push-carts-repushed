@@ -2,7 +2,8 @@
   "mod_id": "tradewind_push_carts",
   "display_name": "Push Carts: Repushed",
   "slug": "push-carts-repushed",
-  "summary": "A hand-pulled push cart: haul it by hand, carry 9 stacks, wear out its wheels and fit a spare. Standalone, needs only NeoForge.",
+  "summary": "A hand-pulled push cart: haul it on foot, carry 9 stacks, wear out its wheels and fit a spare. Needs no other mods.",
+  "tagline": "A hand-pulled cart for hauling goods to market",
   "license_id": "MIT",
   "version_from": "gradle.properties",
   "jar": "build/libs/pushcarts-neoforge-1.21.1-{version}.jar",
@@ -51,5 +52,9 @@
       ".gradle/**"
     ],
     "jar_exclude": []
+  },
+  "curseforge": {
+    "project_id": 1878886,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/push-carts-repushed"
   }
 }

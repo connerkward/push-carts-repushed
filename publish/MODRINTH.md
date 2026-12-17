@@ -22,21 +22,23 @@ Field values for the project and version forms (the upload script reads `publish
 
 ## Description (markdown body)
 
-**Push Carts: Repushed** adds a hand cart you pull yourself. It carries 9 stacks, slows you down, and its wheels wear out. **Standalone: needs only NeoForge 1.21.1, no other mod.** Install on both client and server. Written from scratch, MIT licensed.
+No horse? Pull it yourself.
 
-### Using it
-- Recipe: a boat, two Cart Wheels and an iron ingot (axle). A Cart Wheel is four sticks around an iron nugget.
-- Right-click the placed cart to take hold; right-click again to let go. It trails you by a short handle, climbs one-block steps, and lets go if you get more than 6 blocks ahead.
-- Sneak + right-click opens its storage: 9 slots by default (config 1 to 3 rows). Hit it to pick it up; the contents drop.
-- It slows you by 30%, up to 30% more as it fills (about 60% of normal walking speed when full).
+**Push Carts: Repushed** adds a hand cart you drag behind you. Load it with nine stacks of goods and haul them to market on foot. The more you pile on the slower you go, and the wheels wear with every mile until the cart finally gives out at the roadside.
 
-### Wheels
-- Wheels wear with the distance you haul it. Blocks in the tag `tradewind_push_carts:roads` (path, gravel, cobblestone, stone bricks) wear at 0.5x; a full cart wears up to 50% faster. Default: about 2000 blocks off-road to a broken wheel.
-- Action-bar messages mark worn, damaged and broken. A broken cart is let go, held still, and drawn crashed: a missing wheel, rolled onto its axle, smoking.
-- Right-click it with a Cart Wheel to fully repair it, or with iron ingots (35 wear each). Wear never destroys the cart.
+<!-- gallery -->
 
-### Config
-`config/tradewind_push_carts-common.toml`: `pushCart.slowdown` (0.3), `pushCart.loadSlowdown` (0.3), `pushCart.storageRows` (1), `wear.blocksPerPoint` (20), `wear.roadMultiplier` (0.5), `wear.loadCap` (0.5), `wear.ironWearPerIngot` (35), `messages`.
+## What it adds
+- **Grab and go.** Right-click to take the handle and again to let go. It follows you up one-block steps.
+- **Nine slots of storage.** Sneak and right-click to open it.
+- **Weight you can feel.** An empty cart slows you a little. A full one slows you a lot.
+- **Wheels that wear.** Roads are gentler on a cart than rough ground. A worn-out cart tips onto its axle and smokes until you fit a new Cart Wheel or mend it with iron.
 
-### Coming from Wagons and Carts for Icy's Better Horses
-The push cart used to live in that mod as `tradewind_wagons:push_cart`. Carts and items from old worlds convert to this mod's `tradewind_push_carts:push_cart` through registry aliases (also from `wagonwear:push_cart`). Aliases only apply while the old namespace does not register that id; wear and the old wheel item are not carried over.
+## Getting started
+Craft one from a boat, two Cart Wheels and an iron ingot. A Cart Wheel is sticks around an iron nugget. Speed, storage and wear are adjustable in the config.
+
+## Works with
+- **Wagons and Carts for Icy's Better Horses:** if you used that mod's push carts, yours carry over automatically.
+
+## Requirements
+Minecraft 1.21.1 and NeoForge. Nothing else. Install on both the client and the server.
