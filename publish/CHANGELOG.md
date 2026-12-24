@@ -2,6 +2,10 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Jar name: `pushcarts-neoforge-1.21.1-<version>.jar`.
 
+## [1.0.1]
+
+- When you run too far ahead and the cart slips out of your hands, a message says so.
+
 ## [1.0.0]
 
 First release as its own mod, for Minecraft 1.21.1 on NeoForge. Needs nothing but NeoForge. The push cart was part of Wagons and Carts for Icy's Better Horses (`tradewind_wagons`) until its 1.1.0.

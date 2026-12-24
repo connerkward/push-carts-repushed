@@ -4,6 +4,7 @@
   "entity.tradewind_push_carts.push_cart": "Push Cart",
   "message.tradewind_push_carts.push_cart.grab": "You take hold of the cart. Right-click again to let go; sneak + right-click opens its storage.",
   "message.tradewind_push_carts.push_cart.release": "You let go of the cart.",
+  "message.tradewind_push_carts.push_cart.slipped": "The cart slipped out of your hands: you got too far ahead.",
   "message.tradewind_push_carts.state.worn": "The cart's wheels are getting worn.",
   "message.tradewind_push_carts.state.damaged": "The cart's wheels are badly damaged. Carry a cart wheel or iron ingots.",
   "message.tradewind_push_carts.state.broken": "A wheel has given out. The cart is stopped until it is repaired.",

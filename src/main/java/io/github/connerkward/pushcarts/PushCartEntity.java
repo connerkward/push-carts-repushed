@@ -178,6 +178,9 @@ public class PushCartEntity extends Entity {
                 if (gap > 0.05) push = dir.scale(Math.min(MAX_SPEED, gap * 0.5));
             }
         } else if (puller != null) {
+            if (p.isAlive() && !p.isRemoved() && p.level() == level()) {
+                p.displayClientMessage(Component.translatable("message.tradewind_push_carts.push_cart.slipped"), true);
+            }
             setPuller(null);
         }
         if (puller != null) { if (tickCount % 10 == 0 || dragged == null) applyDrag(puller); } else clearDrag();
