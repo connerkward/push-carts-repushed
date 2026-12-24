@@ -55,6 +55,9 @@
   },
   "curseforge": {
     "project_id": 1878886,
-    "url": "https://www.curseforge.com/minecraft/mc-mods/push-carts-repushed"
+    "url": "https://www.curseforge.com/minecraft/mc-mods/push-carts-repushed",
+    "files": {
+      "1.0.0": 10562811
+    }
   }
 }

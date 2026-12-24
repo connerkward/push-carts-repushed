@@ -1,0 +1,78 @@
+{
+  "mod": "pushcarts-repushed",
+  "features": [
+    {
+      "id": "grab-and-haul",
+      "name": "Right-click to take the handle and haul the cart behind you, up one-block steps",
+      "stage": "built",
+      "evidence": "",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "cart-storage",
+      "name": "Sneak and right-click to open nine slots of storage",
+      "stage": "built",
+      "evidence": "",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "weight-slows",
+      "name": "The cart slows you a little empty and more as it fills",
+      "stage": "built",
+      "evidence": "",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "wheel-wear",
+      "name": "Wheels wear with distance, slower on roads and faster when full",
+      "stage": "agent-tested",
+      "evidence": "unit test WearModelTest (accrual, roadsWearSlower, fullCartWearsFasterByCap); model only",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "breakdown",
+      "name": "A worn-out cart breaks down, is let go and smokes",
+      "stage": "built",
+      "evidence": "WearModelTest.clampsAndBreaks covers the threshold only",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "repair",
+      "name": "Fit a Cart Wheel or iron ingots to repair it",
+      "stage": "built",
+      "evidence": "",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "craft-cart",
+      "name": "Craft the cart from a boat, two Cart Wheels and an iron ingot",
+      "stage": "built",
+      "evidence": "",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    },
+    {
+      "id": "old-cart-carryover",
+      "name": "Carts from Wagons and Carts for Icy's Better Horses carry over",
+      "stage": "built",
+      "evidence": "",
+      "by": "agent",
+      "date": "2026-12-17",
+      "source": ""
+    }
+  ],
+  "override": null
+}
